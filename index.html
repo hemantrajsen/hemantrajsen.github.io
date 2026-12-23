@@ -29,6 +29,11 @@
                         <path d="M18 9.00005C18 9.00005 13.5811 15 12 15C10.4188 15 6 9 6 9" stroke="currentColor"
                             stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
                     </svg></li>
+                <li><a href="#Experience">Experience</a><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+                        width="16" height="16" color="#d3d3d3" fill="none">
+                        <path d="M18 9.00005C18 9.00005 13.5811 15 12 15C10.4188 15 6 9 6 9" stroke="currentColor"
+                            stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                    </svg></li>
                 <li><a href="#Projects">Projects</a><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
                         width="16" height="16" color="#d3d3d3" fill="none">
                         <path d="M18 9.00005C18 9.00005 13.5811 15 12 15C10.4188 15 6 9 6 9" stroke="currentColor"
@@ -73,15 +78,411 @@
                 <p class="para"><a href="assets/Hemant_ML_CV.pdf" target="_blank">Click here to see My CV in a new tab.</a></p>
             </section>
 
+            <section id="Experience" class="mp">
+                <h2 class="heading">Work &amp; Experience :</h2>
+                <ul class="projects-flex para">
+                    <li class="project-container">
+                        <div class="project-header">
+                            <h4>Summer Internship '26 :
+                                <a href="https://github.com/hemantrajsen/TrustLayer-AI---Fraud-Intelligence" target="_blank">
+                                    TrustLayer AI — Fraud Intelligence Pipeline
+                                </a>
+                            </h4>
+                            <span class="project-badge">Data Science &amp; AI</span>
+                        </div>
+                        <p class="project-desc">
+                            Built an end-to-end multi-model enterprise fraud intelligence and entity-resolution pipeline
+                            orchestrating OCR document verification, graph intelligence, semantic deduplication,
+                            forensic metadata inspection, and anomaly detection into a unified risk assessment engine.
+                        </p>
+                        <ul class="project-highlights">
+                            <li><strong>Document Analysis (M1):</strong> Automated OCR, document classification, and KYC/business identifier extraction (PAN, GST, TAN, CIN) using <strong>PaddleOCR</strong>, <strong>PyMuPDF</strong>, and <strong>OpenCV</strong>.</li>
+                            <li><strong>Fraud Graph Intelligence (M7):</strong> Persistent case and identity-asset graph in <strong>Neo4j AuraDB</strong> linking shared bank accounts, devices, phones, tax IDs, emails, domains, and IPs, with interactive <strong>NetworkX / PyVis</strong> fraud graph exports.</li>
+                            <li><strong>Duplicate Profile Detection (M9):</strong> Semantic and fuzzy entity matching combining <strong>SentenceTransformers</strong> (<code>all-MiniLM-L6-v2</code>), <strong>FAISS</strong> vector indexing, and <strong>RapidFuzz</strong>.</li>
+                            <li><strong>Metadata Tampering &amp; Anomaly Detection (M10 &amp; M12):</strong> Forensic EXIF/MP4/PDF metadata inspection (<code>piexif</code>, <code>mutagen</code>, <code>PyMuPDF</code>) alongside an <strong>Isolation Forest</strong> reuse-velocity detector and fail-fast DNS/MX domain checks.</li>
+                            <li><strong>Risk Fusion Engine (M8):</strong> Aggregates upstream detector signals into a calibrated 0–100 risk score, confidence tier, rule-engine adjustments, and explainable reason codes.</li>
+                        </ul>
+                        <div class="tech-tags">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">Neo4j AuraDB</span>
+                            <span class="tech-tag">PaddleOCR</span>
+                            <span class="tech-tag">FAISS</span>
+                            <span class="tech-tag">SentenceTransformers</span>
+                            <span class="tech-tag">scikit-learn</span>
+                            <span class="tech-tag">PyMuPDF</span>
+                            <span class="tech-tag">NetworkX &amp; PyVis</span>
+                        </div>
+                        <p class="project-links">
+                            -&gt; Repository: <a href="https://github.com/hemantrajsen/TrustLayer-AI---Fraud-Intelligence" target="_blank">View on GitHub</a>
+                        </p>
+                    </li>
+                </ul>
+            </section>
+
             <section id="Projects" class="mp">
                 <h2 class="heading">Projects :</h2>
                 <ul class="projects-flex para">
                     <li class="project-container">
-                        <h4>Project_1 : Mobile App: 
-                            <a href="https://github.com/hemantrajsen/Smaran-App" target="_blank" style="color: black;"> 
-                            smaran</a>
-                        </h4>
-                        <p style="margin-top: 5px;">This is my first project in the field of Mobile Application Development. The App is very
+                        <div class="project-header">
+                            <h4>Project_1 : ML &amp; Sports Analytics:
+                                <a href="https://github.com/hemantrajsen/StintIQ" target="_blank">
+                                    StintIQ
+                                </a>
+                            </h4>
+                            <span class="project-badge">Predictive Race Strategy</span>
+                        </div>
+                        <p class="project-desc">
+                            An interactive Formula 1 telemetry and predictive race strategy platform built on
+                            <strong>FastF1</strong> and <strong>OpenF1</strong> data covering <strong>19,644 driver-laps</strong>
+                            across 17 completed 2026 Grands Prix (15,193 clean green-flag laps across 843 stints), paired
+                            with a multi-page <strong>Streamlit</strong> and <strong>Plotly</strong> analytics dashboard.
+                        </p>
+                        <ul class="project-highlights">
+                            <li><strong>Interactive Telemetry &amp; Stint Exploration:</strong> Multi-driver lap pace delta tracing (<strong>Race Explorer</strong>), FastF1 speed-trap &amp; sector analysis (<strong>Telemetry</strong>), and historical compound pace comparison with an interactive tire-age slider (<strong>Stint Lab</strong>).</li>
+                            <li><strong>Monte Carlo Strategy Optimiser (Model 3):</strong> Vectorized <strong>NumPy</strong> shared-world simulator running 500–2,000 trials over FIA-legal 1-stop and 2-stop compound sequences and pit windows to rank Plan A/B/C with P10/P50/P90 finish bounds, timeline Gantt, and cumulative delta fan charts, backtested across 5 historical 2026 Grands Prix.</li>
+                            <li><strong>Safety Car / VSC Hazard Model (Model 4):</strong> Strictly lagged (<code>t-1</code>) L2-regularized Logistic Regression model with 60-event cluster bootstrap calibration, passing 15/15 leakage checks and feeding pit-loss discounts into strategy simulation.</li>
+                            <li><strong>Multi-Layer Predictive Pipeline &amp; UI:</strong> Integrates CatBoost MultiQuantile lap-time regression (Model 1, Test R&sup2; = 0.8532), fuel-corrected tire degradation analysis (Model 2, 81.0% q10–q90 coverage), and pre-race Ridge + 4,000-trial Monte Carlo finishing-position forecasting (Model 5, beating grid-only MAE &amp; RPS across 15 backtested races) inside <code>app.py</code>.</li>
+                        </ul>
+                        <p class="demo-gallery-label">-&gt; Live Demo Gallery <span class="demo-gallery-hint">(scroll horizontally &bull; click any image to enlarge)</span> :</p>
+                        <ul class="project-img-wide">
+                            <li>
+                                <figure class="demo-card">
+                                    <div class="demo-frame">
+                                        <img src="assets/stintiq_img/overview.png" alt="StintIQ Overview dashboard showing 2026 coverage and M1-M5 suite status" loading="lazy">
+                                        <span class="demo-zoom-hint">Click to zoom</span>
+                                    </div>
+                                    <figcaption>
+                                        <strong>1. Overview &amp; 5-Model Suite</strong>
+                                        <span>19,644 raw / 15,193 engineered laps across 17 Grands Prix and M1–M5 live status.</span>
+                                    </figcaption>
+                                </figure>
+                            </li>
+                            <li>
+                                <figure class="demo-card">
+                                    <div class="demo-frame">
+                                        <img src="assets/stintiq_img/race_explorer.png" alt="StintIQ Race Explorer multi-driver lap pace delta trace" loading="lazy">
+                                        <span class="demo-zoom-hint">Click to zoom</span>
+                                    </div>
+                                    <figcaption>
+                                        <strong>2. Race Explorer — Pace by Lap</strong>
+                                        <span>Filter by Grand Prix, driver, compound, and lap window to compare pace deltas.</span>
+                                    </figcaption>
+                                </figure>
+                            </li>
+                            <li>
+                                <figure class="demo-card">
+                                    <div class="demo-frame">
+                                        <img src="assets/stintiq_img/telemetry.png" alt="StintIQ Telemetry speed-trap comparison across drivers" loading="lazy">
+                                        <span class="demo-zoom-hint">Click to zoom</span>
+                                    </div>
+                                    <figcaption>
+                                        <strong>3. Telemetry &amp; Speed Traps</strong>
+                                        <span>Compare Intermediate 1/2, Finish Line, and Start/Finish speed traps plus sector pace.</span>
+                                    </figcaption>
+                                </figure>
+                            </li>
+                            <li>
+                                <figure class="demo-card">
+                                    <div class="demo-frame">
+                                        <img src="assets/stintiq_img/stint_lab.png" alt="StintIQ Stint Lab observed tire degradation profile" loading="lazy">
+                                        <span class="demo-zoom-hint">Click to zoom</span>
+                                    </div>
+                                    <figcaption>
+                                        <strong>4. Stint Lab — Observed Tire Wear</strong>
+                                        <span>Inspect median pace delta across SOFT, MEDIUM, and HARD compounds at any tire age.</span>
+                                    </figcaption>
+                                </figure>
+                            </li>
+                            <li>
+                                <figure class="demo-card">
+                                    <div class="demo-frame">
+                                        <img src="assets/stintiq_img/strategy_plans.png" alt="StintIQ Model 3 Strategy Simulator Plan A, B, and C comparison and Gantt timeline" loading="lazy">
+                                        <span class="demo-zoom-hint">Click to zoom</span>
+                                    </div>
+                                    <figcaption>
+                                        <strong>5. Model 3 · Strategy Plans &amp; Timeline</strong>
+                                        <span>Rank Plan A/B/C by expected race time, q90 downside, SC/VSC odds, and cliff limits.</span>
+                                    </figcaption>
+                                </figure>
+                            </li>
+                            <li>
+                                <figure class="demo-card">
+                                    <div class="demo-frame">
+                                        <img src="assets/stintiq_img/strategy_charts.png" alt="StintIQ Model 3 Monte Carlo cumulative time delta fan chart and Plan A degradation curves" loading="lazy">
+                                        <span class="demo-zoom-hint">Click to zoom</span>
+                                    </div>
+                                    <figcaption>
+                                        <strong>6. Model 3 · Monte Carlo Fan Chart</strong>
+                                        <span>Shared-world q10–q90 cumulative time deltas and stint-by-stint tire degradation curves.</span>
+                                    </figcaption>
+                                </figure>
+                            </li>
+                            <li>
+                                <figure class="demo-card">
+                                    <div class="demo-frame">
+                                        <img src="assets/stintiq_img/model1_lap_pace.png" alt="StintIQ Model 1 Lap Pace Regression CatBoost MultiQuantile benchmark" loading="lazy">
+                                        <span class="demo-zoom-hint">Click to zoom</span>
+                                    </div>
+                                    <figcaption>
+                                        <strong>7. Model 01 · Lap Pace Regression</strong>
+                                        <span>CatBoost MultiQuantile benchmark (MAE 0.372s, R&sup2; 0.853, +8.9% lift vs AR(1)).</span>
+                                    </figcaption>
+                                </figure>
+                            </li>
+                            <li>
+                                <figure class="demo-card">
+                                    <div class="demo-frame">
+                                        <img src="assets/stintiq_img/tire_degradation.png" alt="StintIQ Model 2 Fuel-corrected tire degradation curves" loading="lazy">
+                                        <span class="demo-zoom-hint">Click to zoom</span>
+                                    </div>
+                                    <figcaption>
+                                        <strong>8. Model 02 · Tire Degradation</strong>
+                                        <span>Fuel-corrected q10/q50/q90 pace-loss curves (81.0% coverage across 843 stints).</span>
+                                    </figcaption>
+                                </figure>
+                            </li>
+                            <li>
+                                <figure class="demo-card">
+                                    <div class="demo-frame">
+                                        <img src="assets/stintiq_img/model4_sc_vsc.png" alt="StintIQ Model 4 Safety Car and VSC out-of-fold hazard curves" loading="lazy">
+                                        <span class="demo-zoom-hint">Click to zoom</span>
+                                    </div>
+                                    <figcaption>
+                                        <strong>9. Model 04 · SC / VSC Hazard Risk</strong>
+                                        <span>Strictly lagged LOEO per-lap neutralization hazard and remaining-race risk curves.</span>
+                                    </figcaption>
+                                </figure>
+                            </li>
+                            <li>
+                                <figure class="demo-card">
+                                    <div class="demo-frame">
+                                        <img src="assets/stintiq_img/race_outcomes.png" alt="StintIQ Model 5 Top-10 Win and Podium odds and P1-P22 heatmap" loading="lazy">
+                                        <span class="demo-zoom-hint">Click to zoom</span>
+                                    </div>
+                                    <figcaption>
+                                        <strong>10. Model 05 · Race Outcome Heatmap</strong>
+                                        <span>Pre-race win/podium odds and full P1–P22 finishing-position probability distribution.</span>
+                                    </figcaption>
+                                </figure>
+                            </li>
+                            <li>
+                                <figure class="demo-card">
+                                    <div class="demo-frame">
+                                        <img src="assets/stintiq_img/model5_backtest.png" alt="StintIQ Model 5 2026 rolling-origin season backtest MAE and RPS" loading="lazy">
+                                        <span class="demo-zoom-hint">Click to zoom</span>
+                                    </div>
+                                    <figcaption>
+                                        <strong>11. Model 05 · 2026 Season Backtest</strong>
+                                        <span>Rolling-origin evaluation across 15 races beating the grid-only MAE and RPS baseline.</span>
+                                    </figcaption>
+                                </figure>
+                            </li>
+                        </ul>
+                        <div class="tech-tags">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">FastF1 &amp; OpenF1</span>
+                            <span class="tech-tag">CatBoost</span>
+                            <span class="tech-tag">scikit-learn</span>
+                            <span class="tech-tag">NumPy &amp; pandas</span>
+                            <span class="tech-tag">Streamlit</span>
+                            <span class="tech-tag">Plotly</span>
+                        </div>
+                        <p class="project-links">
+                            -&gt; Repository: <a href="https://github.com/hemantrajsen/StintIQ" target="_blank">View on GitHub</a>
+                        </p>
+                    </li>
+
+                    <li class="project-container">
+                        <div class="project-header">
+                            <h4>Project_2 : Web App (FinTech):
+                                <a href="https://github.com/hemantrajsen/FinCalc" target="_blank">
+                                    ArthaCalc
+                                </a>
+                            </h4>
+                            <span class="project-badge">React &amp; TypeScript</span>
+                        </div>
+                        <p class="project-desc">
+                            <em>Smart calculators for smarter financial decisions</em> — a fast, responsive, zero-sign-up
+                            web suite of <strong>10 financial calculators</strong> designed for real-time personal finance,
+                            investment, and tax planning with interactive visualizations and dark mode support.
+                        </p>
+                        <ul class="project-highlights">
+                            <li><strong>Loans &amp; Debt:</strong> Loan/EMI Calculator (with donut payment breakdown), Mortgage Calculator (principal, property tax &amp; insurance breakdown), and Credit Card Payoff planner.</li>
+                            <li><strong>Savings &amp; Investment:</strong> Compound Interest Calculator (with growth area chart), Retirement Planner (with long-term savings trajectory), and Investment Return (ROI &amp; CAGR).</li>
+                            <li><strong>Income, Tax &amp; Everyday Finance:</strong> Net Salary Calculator (5-way tax &amp; deduction pie chart), Federal Tax Estimator, Hourly-to-Annual Salary Converter, and Tip &amp; Bill-Split Calculator with quick presets.</li>
+                            <li><strong>Interactive UX:</strong> Instant live search dropdown, category browsing, dynamic <strong>Recharts</strong> visualizations, Light &amp; Dark Mode theme toggle, and accessible <strong>shadcn/ui + Radix UI</strong> components.</li>
+                        </ul>
+                        <p class="demo-gallery-label">-&gt; Live Demo Gallery — All 10 Calculators &amp; Core Features <span class="demo-gallery-hint">(scroll horizontally &bull; click any image to enlarge)</span> :</p>
+                        <ul class="project-img-wide">
+                            <li>
+                                <figure class="demo-card">
+                                    <div class="demo-frame demo-frame--dark">
+                                        <img src="assets/arthacalc_img/hero_search_dark.png" alt="ArthaCalc Dark Mode hero and instant calculator search dropdown" loading="lazy">
+                                        <span class="demo-zoom-hint">Click to zoom</span>
+                                    </div>
+                                    <figcaption>
+                                        <strong>1. Dark Mode Hero &amp; Live Search</strong>
+                                        <span>Instant client-side calculator search with Light/Dark theme switching.</span>
+                                    </figcaption>
+                                </figure>
+                            </li>
+                            <li>
+                                <figure class="demo-card">
+                                    <div class="demo-frame">
+                                        <img src="assets/arthacalc_img/categories.png" alt="ArthaCalc Browse by Category and Popular Calculators view" loading="lazy">
+                                        <span class="demo-zoom-hint">Click to zoom</span>
+                                    </div>
+                                    <figcaption>
+                                        <strong>2. Category Browser &amp; Popular Tools</strong>
+                                        <span>Organized across Loans &amp; Debt, Savings &amp; Investment, Income &amp; Tax, and Everyday Finance.</span>
+                                    </figcaption>
+                                </figure>
+                            </li>
+                            <li>
+                                <figure class="demo-card">
+                                    <div class="demo-frame">
+                                        <img src="assets/arthacalc_img/loan_emi.png" alt="ArthaCalc Loan EMI Calculator with Recharts payment breakdown donut chart" loading="lazy">
+                                        <span class="demo-zoom-hint">Click to zoom</span>
+                                    </div>
+                                    <figcaption>
+                                        <strong>3. Loan / EMI Calculator</strong>
+                                        <span>Real-time monthly EMI, total interest, and Principal vs. Interest donut breakdown.</span>
+                                    </figcaption>
+                                </figure>
+                            </li>
+                            <li>
+                                <figure class="demo-card">
+                                    <div class="demo-frame">
+                                        <img src="assets/arthacalc_img/mortgage.png" alt="ArthaCalc Mortgage Calculator with principal, property tax, and insurance breakdown" loading="lazy">
+                                        <span class="demo-zoom-hint">Click to zoom</span>
+                                    </div>
+                                    <figcaption>
+                                        <strong>4. Mortgage Calculator</strong>
+                                        <span>Estimates monthly payment across Principal &amp; Interest, Property Tax, and Insurance.</span>
+                                    </figcaption>
+                                </figure>
+                            </li>
+                            <li>
+                                <figure class="demo-card">
+                                    <div class="demo-frame">
+                                        <img src="assets/arthacalc_img/credit_card_payoff.png" alt="ArthaCalc Credit Card Payoff Calculator showing months to payoff and total interest" loading="lazy">
+                                        <span class="demo-zoom-hint">Click to zoom</span>
+                                    </div>
+                                    <figcaption>
+                                        <strong>5. Credit Card Payoff Planner</strong>
+                                        <span>Calculates exact payoff timeline in months/years and total APR interest cost.</span>
+                                    </figcaption>
+                                </figure>
+                            </li>
+                            <li>
+                                <figure class="demo-card">
+                                    <div class="demo-frame">
+                                        <img src="assets/arthacalc_img/compound_interest.png" alt="ArthaCalc Compound Interest Calculator with Growth Over Time area chart" loading="lazy">
+                                        <span class="demo-zoom-hint">Click to zoom</span>
+                                    </div>
+                                    <figcaption>
+                                        <strong>6. Compound Interest Calculator</strong>
+                                        <span>Interactive Recharts area projection comparing Principal vs. compounded growth.</span>
+                                    </figcaption>
+                                </figure>
+                            </li>
+                            <li>
+                                <figure class="demo-card">
+                                    <div class="demo-frame demo-frame--dark">
+                                        <img src="assets/arthacalc_img/retirement_dark.png" alt="ArthaCalc Retirement Planner in Dark Mode with Savings Growth area chart" loading="lazy">
+                                        <span class="demo-zoom-hint">Click to zoom</span>
+                                    </div>
+                                    <figcaption>
+                                        <strong>7. Retirement Planner (Dark Mode)</strong>
+                                        <span>Projects corpus at retirement, 30-year monthly income, and dark-mode savings curve.</span>
+                                    </figcaption>
+                                </figure>
+                            </li>
+                            <li>
+                                <figure class="demo-card">
+                                    <div class="demo-frame">
+                                        <img src="assets/arthacalc_img/investment_return.png" alt="ArthaCalc Investment Return Calculator showing Total Return, ROI, and CAGR" loading="lazy">
+                                        <span class="demo-zoom-hint">Click to zoom</span>
+                                    </div>
+                                    <figcaption>
+                                        <strong>8. Investment Return (ROI &amp; CAGR)</strong>
+                                        <span>Computes absolute gain, percentage return, and Compound Annual Growth Rate.</span>
+                                    </figcaption>
+                                </figure>
+                            </li>
+                            <li>
+                                <figure class="demo-card">
+                                    <div class="demo-frame">
+                                        <img src="assets/arthacalc_img/net_salary.png" alt="ArthaCalc Net Salary Calculator with 5-slice Salary Breakdown chart" loading="lazy">
+                                        <span class="demo-zoom-hint">Click to zoom</span>
+                                    </div>
+                                    <figcaption>
+                                        <strong>9. Net Salary &amp; Deduction Breakdown</strong>
+                                        <span>Visualizes Net Pay, Federal Tax, State Tax, FICA, and 401(k) contributions.</span>
+                                    </figcaption>
+                                </figure>
+                            </li>
+                            <li>
+                                <figure class="demo-card">
+                                    <div class="demo-frame">
+                                        <img src="assets/arthacalc_img/tax_estimator.png" alt="ArthaCalc Federal Tax Estimator with filing status selector" loading="lazy">
+                                        <span class="demo-zoom-hint">Click to zoom</span>
+                                    </div>
+                                    <figcaption>
+                                        <strong>10. Federal Tax Estimator</strong>
+                                        <span>Estimates tax liability, after-tax income, effective rate, and standard deduction.</span>
+                                    </figcaption>
+                                </figure>
+                            </li>
+                            <li>
+                                <figure class="demo-card">
+                                    <div class="demo-frame">
+                                        <img src="assets/arthacalc_img/salary_converter.png" alt="ArthaCalc Salary Converter across hourly, daily, weekly, monthly, and annual pay" loading="lazy">
+                                        <span class="demo-zoom-hint">Click to zoom</span>
+                                    </div>
+                                    <figcaption>
+                                        <strong>11. Salary Converter</strong>
+                                        <span>Converts compensation across hourly, daily, weekly, monthly, and annual intervals.</span>
+                                    </figcaption>
+                                </figure>
+                            </li>
+                            <li>
+                                <figure class="demo-card">
+                                    <div class="demo-frame">
+                                        <img src="assets/arthacalc_img/tip_calculator.png" alt="ArthaCalc Tip Calculator with quick tip presets and per-person split" loading="lazy">
+                                        <span class="demo-zoom-hint">Click to zoom</span>
+                                    </div>
+                                    <figcaption>
+                                        <strong>12. Tip &amp; Bill-Split Calculator</strong>
+                                        <span>Quick percentage presets (10%–25%) and instant per-person bill &amp; tip splitting.</span>
+                                    </figcaption>
+                                </figure>
+                            </li>
+                        </ul>
+                        <div class="tech-tags">
+                            <span class="tech-tag">React 19</span>
+                            <span class="tech-tag">TypeScript</span>
+                            <span class="tech-tag">Vite</span>
+                            <span class="tech-tag">Tailwind CSS</span>
+                            <span class="tech-tag">shadcn/ui &amp; Radix UI</span>
+                            <span class="tech-tag">Recharts</span>
+                            <span class="tech-tag">TanStack Query</span>
+                        </div>
+                        <p class="project-links">
+                            -&gt; Repository: <a href="https://github.com/hemantrajsen/FinCalc" target="_blank">View on GitHub</a>
+                        </p>
+                    </li>
+
+                    <li class="project-container">
+                        <div class="project-header">
+                            <h4>Project_3 : Mobile App:
+                                <a href="https://github.com/hemantrajsen/Smaran-App" target="_blank">
+                                    smaran
+                                </a>
+                            </h4>
+                            <span class="project-badge">Flutter &amp; Dart</span>
+                        </div>
+                        <p class="project-desc">This is my first project in the field of Mobile Application Development. The App is very
                             simple yet effective for the Japa/Meditation, smaran focuses on providing the best vibe and
                             real japa feel through Focus mode(inspired by Gomukh). And the app has several other
                             features like Mantra display, History screen and so much more.
@@ -103,12 +504,15 @@
                         </p>
                     </li>
                     <li class="project-container">
-                        <h4>Project_2 : Mobile App: 
-                            <a href="https://github.com/hemantrajsen/MintPDF-App" target="_blank"
-                                style="color: rgb(0, 0, 0);">
-                                MintPDF</a>
+                        <div class="project-header">
+                            <h4>Project_4 : Mobile App:
+                                <a href="https://github.com/hemantrajsen/MintPDF-App" target="_blank">
+                                    MintPDF
+                                </a>
                             </h4>
-                        <p style="margin-top: 5px;">This is also the Mobile application development project, made for the Professionals who want
+                            <span class="project-badge">Flutter &amp; Dart</span>
+                        </div>
+                        <p class="project-desc">This is also the Mobile application development project, made for the Professionals who want
                             full <strong>Privacy and control over there files</strong>. The App's primary function is to
                             process all the data in the mobile itself, offline. No internet, No login, No cloud needed.
                         </p>
@@ -131,7 +535,7 @@
                         </p>
                     </li>
                     <li class="project-container">
-                        <h4>And Some more projects on ML, Python on Github! Visit the <a href="https://github.com/hemantrajsen" target="_blank">Profile!</a></h4>
+                        <h4>And more projects on ML, Python, and Web Development on GitHub! Visit the <a href="https://github.com/hemantrajsen" target="_blank">Profile!</a></h4>
                     </li>
                 </ul>
             </section>
@@ -157,6 +561,24 @@
             </section>
         </footer>
     </div>
+
+    <div id="demo-lightbox" class="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Demo preview">
+        <button type="button" class="lightbox-close" aria-label="Close preview">&times;</button>
+        <button type="button" class="lightbox-nav lightbox-prev" aria-label="Previous screenshot">&#10094;</button>
+        <div class="lightbox-dialog">
+            <img id="lightbox-img" src="" alt="">
+            <div class="lightbox-meta">
+                <div>
+                    <strong id="lightbox-title"></strong>
+                    <p id="lightbox-caption"></p>
+                </div>
+                <span id="lightbox-counter"></span>
+            </div>
+        </div>
+        <button type="button" class="lightbox-nav lightbox-next" aria-label="Next screenshot">&#10095;</button>
+    </div>
+
+    <script src="script.js"></script>
 </body>
 
 </html>

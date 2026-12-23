@@ -164,11 +164,79 @@ nav {
 }
 
 .project-container {
-    transition: transform 0.3s ease-in-out;
+    transition: box-shadow 0.25s ease;
 }
 
 .project-container:hover {
-    transform: scale(1.02);
+    box-shadow: 0 12px 28px rgba(40, 48, 52, 0.35);
+}
+
+.project-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.project-header h4 a {
+    color: #000000;
+}
+
+.project-badge {
+    font-size: 13px;
+    font-weight: 500;
+    background: rgba(82, 92, 91, 0.14);
+    color: #2f3839;
+    border: 1px solid rgba(82, 92, 91, 0.25);
+    padding: 3px 10px;
+    border-radius: 999px;
+}
+
+.project-desc {
+    margin-top: 8px;
+    line-height: 1.6;
+}
+
+.project-highlights {
+    margin: 10px 0 12px 22px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    font-size: 16px;
+    line-height: 1.55;
+}
+
+.project-highlights code {
+    font-family: monospace;
+    font-size: 14px;
+    background: rgba(0, 0, 0, 0.08);
+    padding: 1px 5px;
+    border-radius: 4px;
+}
+
+.tech-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 10px 0;
+}
+
+.tech-tag {
+    font-size: 13px;
+    background: rgba(47, 56, 57, 0.9);
+    color: #f4f5f7;
+    padding: 3px 10px;
+    border-radius: 6px;
+}
+
+.project-links {
+    margin-top: 8px;
+}
+
+.project-links a {
+    color: #1f3b4d;
+    font-weight: 500;
 }
 
 /* =========================================
@@ -176,7 +244,8 @@ nav {
    ========================================= */
 
 .project-img, 
-.project-img1 {
+.project-img1,
+.project-img-wide {
     display: flex !important;
     flex-direction: row !important;
     flex-wrap: nowrap !important; /* FORCES horizontal layout */
@@ -191,11 +260,13 @@ nav {
 
 /* Hide the ugly default scrollbar on Chrome/Safari but keep it functional */
 .project-img::-webkit-scrollbar,
-.project-img1::-webkit-scrollbar {
+.project-img1::-webkit-scrollbar,
+.project-img-wide::-webkit-scrollbar {
     height: 6px;
 }
 .project-img::-webkit-scrollbar-thumb,
-.project-img1::-webkit-scrollbar-thumb {
+.project-img1::-webkit-scrollbar-thumb,
+.project-img-wide::-webkit-scrollbar-thumb {
     background: rgba(0,0,0,0.2);
     border-radius: 10px;
 }
@@ -205,6 +276,15 @@ nav {
 .project-img1 li {
     flex: 0 0 auto !important; 
     width: 200px !important; 
+    background: transparent;
+    list-style: none;
+    padding: 0;
+    box-shadow: none;
+}
+
+.project-img-wide li {
+    flex: 0 0 auto !important;
+    width: 480px !important;
     background: transparent;
     list-style: none;
     padding: 0;
@@ -222,6 +302,213 @@ nav {
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
     display: block;
     margin: 0;
+    cursor: zoom-in;
+}
+
+.demo-gallery-label {
+    margin-top: 10px;
+    font-weight: 500;
+}
+
+.demo-gallery-hint {
+    font-size: 13px;
+    font-weight: 400;
+    color: #3f4a4d;
+}
+
+.demo-card {
+    background: #ffffff;
+    border: 1px solid rgba(0, 0, 0, 0.12);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.demo-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.16);
+}
+
+.demo-frame {
+    position: relative;
+    width: 100%;
+    height: 310px;
+    background: #f3f5f8;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+    padding: 6px;
+}
+
+.demo-frame--dark {
+    background: #14171d;
+}
+
+/* Uncropped landscape screenshots for desktop web/dashboard apps */
+.demo-frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+    margin: 0;
+    cursor: zoom-in;
+    border-radius: 6px;
+}
+
+.demo-zoom-hint {
+    position: absolute;
+    right: 10px;
+    bottom: 10px;
+    background: rgba(23, 25, 35, 0.78);
+    color: #ffffff;
+    font-size: 11px;
+    padding: 3px 9px;
+    border-radius: 999px;
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity 0.2s ease;
+}
+
+.demo-frame:hover .demo-zoom-hint {
+    opacity: 1;
+}
+
+.demo-card figcaption {
+    padding: 10px 14px 12px 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.demo-card figcaption strong {
+    font-size: 14px;
+    color: #171923;
+    line-height: 1.35;
+}
+
+.demo-card figcaption span {
+    font-size: 12.5px;
+    color: #4b5563;
+    line-height: 1.45;
+}
+
+/* =========================================
+   LIGHTBOX MODAL FOR DEMO SCREENSHOTS
+   ========================================= */
+
+.lightbox {
+    position: fixed;
+    inset: 0;
+    background: rgba(12, 16, 20, 0.92);
+    backdrop-filter: blur(4px);
+    z-index: 1000;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+}
+
+.lightbox.is-open {
+    display: flex;
+}
+
+.lightbox-dialog {
+    max-width: 90vw;
+    max-height: 92vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+}
+
+.lightbox-dialog img {
+    max-width: 90vw;
+    max-height: 78vh;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    border-radius: 10px;
+    background: #ffffff;
+    box-shadow: 0 18px 48px rgba(0, 0, 0, 0.5);
+}
+
+.lightbox-meta {
+    width: 100%;
+    max-width: 960px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 16px;
+    color: #f3f4f6;
+}
+
+.lightbox-meta strong {
+    display: block;
+    font-size: 16px;
+    color: #ffffff;
+}
+
+.lightbox-meta p {
+    font-size: 13.5px;
+    color: #cbd5e1;
+    margin-top: 2px;
+}
+
+#lightbox-counter {
+    font-size: 13px;
+    color: #cbd5e1;
+    white-space: nowrap;
+    padding-top: 2px;
+}
+
+.lightbox-close,
+.lightbox-nav {
+    position: fixed;
+    background: rgba(255, 255, 255, 0.14);
+    color: #ffffff;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 999px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.2s ease;
+}
+
+.lightbox-close:hover,
+.lightbox-nav:hover {
+    background: rgba(255, 255, 255, 0.26);
+}
+
+.lightbox-close {
+    top: 18px;
+    right: 22px;
+    width: 42px;
+    height: 42px;
+    font-size: 26px;
+    line-height: 1;
+}
+
+.lightbox-nav {
+    top: 50%;
+    transform: translateY(-50%);
+    width: 44px;
+    height: 44px;
+    font-size: 20px;
+}
+
+.lightbox-prev {
+    left: 18px;
+}
+
+.lightbox-next {
+    right: 18px;
 }
 
 .contact li img {
@@ -240,26 +527,61 @@ nav {
 
 @media (max-width: 768px) {
     nav {
-        height: 100px;
-        padding: 0 15px;
+        height: auto;
+        min-height: 90px;
+        padding: 12px 15px;
         flex-direction: row; /* This forces the logo and links to stay side-by-side */
         justify-content: space-between;
         align-items: center;
+        gap: 10px;
     }
 
     .logo img {
-        width: 180px; /* Scaled down so the nav links have room */
+        width: 165px; /* Scaled down so the nav links have room */
     }
 
     .navlist {
         flex-direction: row;
-        flex-wrap: nowrap; /* Prevents links from dropping to the next line */
-        gap: 15px;
+        flex-wrap: wrap; /* Wraps gracefully if needed on narrow screens */
+        justify-content: flex-end;
+        gap: 10px 14px;
+    }
+
+    .navlist li {
+        display: flex;
+        align-items: center;
+        gap: 2px;
     }
 
     .navlist a {
         font-size: 14px; /* Slightly smaller font to fit the screen */
         margin-left: 0;
+    }
+
+    .project-highlights {
+        font-size: 15px;
+    }
+
+    .project-img-wide li {
+        width: 380px !important;
+    }
+
+    .demo-frame {
+        height: 250px;
+    }
+
+    .lightbox-nav {
+        width: 36px;
+        height: 36px;
+        font-size: 16px;
+    }
+
+    .lightbox-prev {
+        left: 8px;
+    }
+
+    .lightbox-next {
+        right: 8px;
     }
 
     #Home {
@@ -286,11 +608,11 @@ nav {
 
 @media (max-width: 480px) {
     .logo img {
-        width: 130px; /* Much smaller logo for narrow phone screens */
+        width: 120px; /* Much smaller logo for narrow phone screens */
     }
 
     .navlist {
-        gap: 8px; /* Tighter spacing between links */
+        gap: 6px 10px; /* Tighter spacing between links */
     }
 
     .navlist a {
@@ -298,8 +620,7 @@ nav {
     }
 
     .navlist svg {
-        width: 12px; /* Scales down your SVG icons slightly */
-        height: 12px;
+        display: none; /* Hide chevron icons on very narrow screens to prevent wrapping clutter */
     }
 
     #Home h1 {
@@ -310,5 +631,13 @@ nav {
     .project-img li, 
     .project-img1 li {
         width: 180px !important;
+    }
+
+    .project-img-wide li {
+        width: 265px !important;
+    }
+
+    .demo-frame {
+        height: 190px;
     }
 }
