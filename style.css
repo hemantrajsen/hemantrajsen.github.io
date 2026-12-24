@@ -164,11 +164,12 @@ nav {
 }
 
 .project-container {
-    transition: box-shadow 0.25s ease;
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
 }
 
 .project-container:hover {
-    box-shadow: 0 12px 28px rgba(40, 48, 52, 0.35);
+    transform: scale(1.02);
+    box-shadow: 0 12px 28px rgba(161, 161, 161, 0.85);
 }
 
 .project-header {
@@ -558,16 +559,199 @@ nav {
         margin-left: 0;
     }
 
-    .project-highlights {
+    .mp {
+        margin: 0;
+        padding: 18px 18px 40px 18px;
+    }
+
+    .heading {
+        font-size: 28px;
+        margin-bottom: 14px;
+    }
+
+    .para {
+        font-size: 16px;
+        line-height: 1.6;
+    }
+
+    .projects-flex {
+        gap: 24px;
+    }
+
+    .projects-flex > li {
+        background: rgba(255, 255, 255, 0.722);
+        padding: 18px 16px;
+        border-radius: 12px;
+        box-shadow: 0 8px 20px rgba(161, 161, 161, 0.75);
+        color: black;
         font-size: 15px;
+        line-height: 1.55;
+    }
+
+    .project-container a {
+        color: #163a4a;
+        text-underline-offset: 3px;
+        overflow-wrap: anywhere;
+    }
+
+    .project-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+        padding-bottom: 12px;
+        border-bottom: 1px solid rgba(47, 56, 57, 0.16);
+    }
+
+    .project-header h4 {
+        font-size: 17px;
+        line-height: 1.38;
+        font-weight: 600;
+        color: #000000;
+    }
+
+    .project-header h4 a {
+        color: #000000;
+        text-decoration-thickness: 1.5px;
+    }
+
+    .project-badge {
+        font-size: 12px;
+        padding: 3px 10px;
+    }
+
+    .project-desc {
+        margin-top: 12px;
+        font-size: 15px;
+        line-height: 1.58;
+        color: #111618;
+    }
+
+    .project-highlights {
+        margin: 12px 0 14px 18px;
+        gap: 8px;
+        font-size: 14.5px;
+        line-height: 1.55;
+        color: #111618;
+    }
+
+    .project-highlights code {
+        font-size: 12.5px;
+        overflow-wrap: anywhere;
+    }
+
+    .demo-gallery-label {
+        margin-top: 12px;
+        font-size: 14.5px;
+        line-height: 1.45;
+        color: #000000;
+    }
+
+    .demo-gallery-hint {
+        display: inline;
+        font-size: 12px;
+        color: #3f4a4d;
+    }
+
+    .project-img,
+    .project-img1,
+    .project-img-wide {
+        width: auto;
+        margin: 4px -16px 0 -16px;
+        padding: 10px 16px 16px 16px;
+        gap: 12px;
+        scroll-snap-type: x proximity;
+        scroll-padding-inline: 16px;
+    }
+
+    .project-img li,
+    .project-img1 li {
+        scroll-snap-align: start;
     }
 
     .project-img-wide li {
-        width: 380px !important;
+        width: clamp(260px, 72%, 380px) !important;
+        scroll-snap-align: start;
+    }
+
+    .demo-card {
+        border-radius: 12px;
+        border: 1px solid rgba(15, 23, 42, 0.1);
+        box-shadow: 0 4px 14px rgba(15, 23, 42, 0.1);
     }
 
     .demo-frame {
-        height: 250px;
+        height: auto;
+        aspect-ratio: 16 / 10;
+        padding: 6px;
+    }
+
+    .demo-frame img {
+        position: absolute;
+        inset: 6px;
+        width: calc(100% - 12px);
+        height: calc(100% - 12px);
+    }
+
+    .demo-card figcaption {
+        padding: 10px 12px 12px 12px;
+        gap: 4px;
+    }
+
+    .demo-card figcaption strong {
+        font-size: 13.5px;
+        line-height: 1.35;
+    }
+
+    .demo-card figcaption span {
+        font-size: 12px;
+        line-height: 1.42;
+    }
+
+    .tech-tags {
+        gap: 6px;
+        margin: 12px 0 10px 0;
+    }
+
+    .tech-tag {
+        font-size: 12px;
+        padding: 4px 9px;
+    }
+
+    .project-links {
+        margin-top: 10px;
+        font-size: 14.5px;
+    }
+
+    .lightbox {
+        padding: 12px;
+    }
+
+    .lightbox-dialog {
+        max-width: 96vw;
+    }
+
+    .lightbox-dialog img {
+        max-width: 94vw;
+        max-height: 70vh;
+    }
+
+    .lightbox-meta {
+        flex-direction: column;
+        gap: 4px;
+    }
+
+    .lightbox-close,
+    .lightbox-nav {
+        background: rgba(15, 23, 30, 0.72);
+        border-color: rgba(255, 255, 255, 0.35);
+    }
+
+    .lightbox-close {
+        top: 12px;
+        right: 12px;
+        width: 38px;
+        height: 38px;
+        font-size: 22px;
     }
 
     .lightbox-nav {
@@ -623,21 +807,102 @@ nav {
         display: none; /* Hide chevron icons on very narrow screens to prevent wrapping clutter */
     }
 
+    .mp {
+        padding: 12px 14px 32px 14px;
+    }
+
+    .heading {
+        font-size: 24px;
+        margin-bottom: 12px;
+    }
+
+    .para {
+        font-size: 15px;
+        line-height: 1.58;
+    }
+
     #Home h1 {
         font-size: 28px;
     }
 
-    /* Keep gallery images slightly smaller on tiny phone screens so they still look good */
-    .project-img li, 
+    .projects-flex {
+        gap: 24px;
+    }
+
+    .projects-flex > li {
+        padding: 15px 14px;
+        border-radius: 12px;
+        font-size: 14px;
+    }
+
+    .project-header {
+        padding-bottom: 10px;
+        gap: 6px;
+    }
+
+    .project-header h4 {
+        font-size: 15.5px;
+    }
+
+    .project-badge {
+        font-size: 11.5px;
+        padding: 2px 9px;
+    }
+
+    .project-desc {
+        margin-top: 10px;
+        font-size: 14px;
+        line-height: 1.55;
+    }
+
+    .project-highlights {
+        margin: 10px 0 12px 16px;
+        gap: 7px;
+        font-size: 13.5px;
+        line-height: 1.5;
+    }
+
+    .project-highlights code {
+        font-size: 12px;
+    }
+
+    .demo-gallery-label {
+        font-size: 14px;
+    }
+
+    .demo-gallery-hint {
+        font-size: 11.5px;
+    }
+
+    .project-img,
+    .project-img1,
+    .project-img-wide {
+        margin: 4px -14px 0 -14px;
+        padding: 8px 14px 14px 14px;
+        gap: 10px;
+        scroll-padding-inline: 14px;
+    }
+
+    /* Keep gallery images proportional on narrow phone screens with a visible scroll peek */
+    .project-img li,
     .project-img1 li {
-        width: 180px !important;
+        width: 50% !important;
+        min-width: 150px;
+        max-width: 180px;
     }
 
     .project-img-wide li {
-        width: 265px !important;
+        width: 82% !important;
+        min-width: 230px;
+        max-width: 295px;
     }
 
-    .demo-frame {
-        height: 190px;
+    .tech-tag {
+        font-size: 11.5px;
+        padding: 3px 8px;
+    }
+
+    .project-links {
+        font-size: 14px;
     }
 }
